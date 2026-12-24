@@ -3,7 +3,7 @@ package main
 	 func lesson1(){
 		fmt.Println("hello world")
 		var name string="Abiraj" //using var to declare variable
-		age:= 20 //used := to declare variable
+		var age uint8 = 20 //modified it to understand integers type; here i used uint8 for memory optimization
 		var address string = "lalitpur"
 		var height= 5.4
 		age++
@@ -15,6 +15,9 @@ package main
 		fmt.Printf("height: %.1f\n",height)
 		fmt.Printf("adult:%t\n ",isadult)
 		fmt.Printf("zero value of pointer type= %v\n ", value1)
+		//var x uint8
+		fmt.Println("throw intger overflow")
+		//x=267  range of uint8 0-255; showcasing overflow
 	 }
 	 func lessonConstant(){
 		const(
@@ -44,6 +47,12 @@ package main
 			)
 			daystatus:= Wednesday
 			fmt.Printf("%d\n",daystatus)
+			x:=20 // variable shadowing
+			if true{
+				x:=10
+				fmt.Println(x)
+			}
+			fmt.Println(x)
 	}
 	 func main(){
 		lesson1()
