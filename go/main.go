@@ -94,11 +94,30 @@ package main
 			fmt.Println("Not approved")
 		}
 	}
+	func test(){
+		fruits:= []string{"apple","banana","mango"}
+		for _, v:=range fruits{
+			fmt.Println(v)
+		}
+		p1:="C:\\Users\\LOQ\\Desktop\\new" //understanding how raw literals work; used in SQL and JSON templates
+		p2:=`C:\\Users\\LOQ\\Desktop\\new`
+		fmt.Println(p1)
+		fmt.Println(p2)
+		poem:=`timi lai dekhe paxi
+		k bhannu bhayo
+		kei bhanina`
+		fmt.Println(poem)
+		name:= "Abiraj" // understanding how raw literals are used for JSON template
+		age:=20
+		body:=fmt.Sprintf(`{"name"="%s","age"="%d"}`,name,age)
+		fmt.Println(body)
+	}
 	 func main(){
 		lesson1()
 		lessonConstant()
 		comp()
 		lessonBoolean()
+		test()
 	 }
 	 	 
 
