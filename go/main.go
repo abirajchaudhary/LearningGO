@@ -5,7 +5,7 @@ package main
 		var name string="Abiraj" //using var to declare variable
 		var age uint8 = 20 //modified it to understand integers type; here i used uint8 for memory optimization
 		var address string = "lalitpur"
-		var height= 5.4
+		var height float32= 5.4
 		age++
 		var isadult= age>=18
 		var value1 *string //zero value
@@ -18,6 +18,9 @@ package main
 		//var x uint8
 		fmt.Println("throw intger overflow")
 		//x=267  range of uint8 0-255; showcasing overflow
+		x:=5
+		y:=8
+		fmt.Println("x<y:",x<y)
 	 }
 	 func lessonConstant(){
 		const(
@@ -54,9 +57,48 @@ package main
 			}
 			fmt.Println(x)
 	}
+	func comp(){
+		c1:=complex(3,5) //learning how to intialize and print complex numbers
+		c2:=4+3i
+		c3:=c1+c2 
+		fmt.Println("Add=",c3) 
+		re:=real(c3)
+		img:=imag(c3)
+		fmt.Println(re,img)
+	}
+	func lessonBoolean(){
+		const(
+			freedeliveryabove=1500
+			mincouponorder=500
+		)
+		cartotal:=1800
+		age:=18
+		isloggedin:=true
+		isPremiumMember:=false
+		hasCoupon:=true
+		iteminstock:=true
+		containsrestricteed:=true
+		cancheckout:= isloggedin && iteminstock && cartotal>0
+		freedelivery:= cartotal>freedeliveryabove || isPremiumMember
+		couponapplied:= hasCoupon && cartotal>=mincouponorder
+		canbuyrestricted:= !containsrestricteed || age>=18
+		orderapproved:= cancheckout && canbuyrestricted
+		fmt.Printf("%t\n",cancheckout)
+		fmt.Printf("%t\n",freedelivery)
+		fmt.Printf("%t\n",couponapplied)
+		fmt.Printf("%t\n",canbuyrestricted)
+		fmt.Printf("%t\n",orderapproved)
+		if orderapproved{
+			fmt.Println("order approved")
+		} else{
+			fmt.Println("Not approved")
+		}
+	}
 	 func main(){
 		lesson1()
 		lessonConstant()
+		comp()
+		lessonBoolean()
 	 }
 	 	 
 
