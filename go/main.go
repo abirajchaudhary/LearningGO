@@ -1,5 +1,6 @@
 package main
 	import "fmt"
+	import "sort"
 	 func lesson1(){
 		fmt.Println("hello world")
 		var name string="Abiraj" //using var to declare variable
@@ -111,6 +112,35 @@ package main
 		age:=20
 		body:=fmt.Sprintf(`{"name"="%s","age"="%d"}`,name,age)
 		fmt.Println(body)
+		var a float32=5.6
+		var b float64=float64(a)
+		fmt.Println(b)
+	}
+	func array(){
+		var arr[4]int //basic syntax of an array
+		arr[0]=1
+		arr[1]=2
+		arr[2]=3
+		arr[3]=4
+		arr1:=[4]int{1,2,3,4}
+		fmt.Println(arr[0]) 
+		fmt.Println(arr[0:2]) //arrya slicing 
+		for i:=0;i<len(arr);i++{ 			//printing array using loop
+			fmt.Println(arr[i])
+		}
+		fmt.Println(arr==arr1)  //comparison of an array
+		arr2:=[4]int{4,2,3,1} //sorting of an array
+		sort.Ints(arr2[:])
+		fmt.Println(arr2)
+		s:=make([]int,3,5)
+		for i:=0;i<3;i++{
+			s[i]=i+1
+		}
+		fmt.Println(s)
+	}
+	type person struct{
+		name string
+		age int
 	}
 	 func main(){
 		lesson1()
@@ -118,6 +148,11 @@ package main
 		comp()
 		lessonBoolean()
 		test()
+		array()
+		p:=new(person)
+		p.name= "Abiraj"
+		p.age=20
+		fmt.Println(p)
 	 }
 	 	 
 
