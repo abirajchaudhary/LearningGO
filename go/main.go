@@ -153,6 +153,10 @@ package main
 		p.name= "Abiraj"
 		p.age=20
 		fmt.Println(p)
+		ages:= make(map[string]int) //map
+		ages["A"]=20
+		ages["B"]=25
+		fmt.Println("B's age:",ages ["B"])
 	 }
 	 	 
 
